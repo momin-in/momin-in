@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Momin
+# 👋 Hi, I’m Momin Dev
 
 - 👀 I’m interested in programming and creating things
 - 🌱 I’m currently learning Python and Java
