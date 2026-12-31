@@ -11,7 +11,7 @@ MOMINUR600 is a ✨ special ✨ repository because its `README.md` (this file) a
 You can click the Preview link to take a look at your changes.
 --->
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mominur600&theme=github)
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=momin-in&theme=github)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xme/0xme/output/github-contribution-grid-snake-dark.svg">
