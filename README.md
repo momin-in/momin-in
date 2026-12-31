@@ -3,7 +3,7 @@
 - 👀 I’m interested in programming and creating things
 - 🌱 I’m currently learning Python and Java
 - 💞️ I’m looking to collaborate on coding projects
-- 📫 Reach me on Instagram: [@your_handle](https://instagram.com/your_handle)
+- 📫 Reach me on Telegram: [Contact](https://t.me/momintips)
 
 ![Profile stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=momin-in&theme=github)
 
