@@ -1,4 +1,4 @@
-name: generate snake animation
+name: generate pacman animation
 
 on:
   schedule:
@@ -15,13 +15,10 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: generate snake svg
-        uses: Platane/snk/svg-only@v3
+      - name: generate pacman svg
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#8b5cf6
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#a78bfa
 
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
